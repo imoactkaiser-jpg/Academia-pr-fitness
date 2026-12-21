@@ -1,0 +1,6 @@
+{
+  "name": "Academia Pró Fitness",
+  "description": "Site oficial da Academia Pró Fitness em Guaçuí - ES. Musculação, funcional, cardio e acompanhamento profissional no Centro. Fale conosco pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
